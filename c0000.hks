@@ -54,6 +54,7 @@
 -- 2024-10-02 - ivi: Updated to ER v1.15
 -- 2024-10-03 - Exelot: Named almost all remaining acts and envs thanks to a list provided by ElaDiDu. Some of the existing ones have been renamed.
 -- 2024-10-10 - ivi: Support for custom spells
+-- 2025-06-15 - Exelot: Renamed env GetSafetyDirection to GetMaxHP
 -- 2026-08-27 - Exelot: Updated to ER v1.17 [Tarnished Edition pre-update]
 ------------------------------------------
 -- Known issues:
